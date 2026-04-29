@@ -1,0 +1,15 @@
+{
+    "components": [
+        {
+            "id": "datatypetransport",
+            "type": "VIEW_PLUGIN",
+            "allowMultipleInstances": false,
+            "name": "sb.custom.plugins.datatypetransport",
+            "propertyEditor": "sb.custom.plugins.datatypetransport.builder.PropertyEditor",
+            "i18n": "sb.custom.plugins.datatypetransport.i18n.i18n",
+            "productionProcessEnabled": false,
+            "productionProcessTitle": "datatypetransport",
+            "supportedPodTypes": ["OTHER"]
+        }
+    ]
+}
